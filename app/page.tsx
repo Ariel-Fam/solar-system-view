@@ -21,7 +21,7 @@ export default function Home() {
 
 
       <div className="bg-black p-4 rounded-3xl mt-40">
-        <h4>The James Webb Space Telescope's new image of the Red Spider Nebula (Image credit: ESA/Webb, NASA & CSA, J. H. Kastner (Rochester Institute of Technology))
+        <h4>The James Webb Space Telescopes new image of the Red Spider Nebula (Image credit: ESA/Webb, NASA & CSA, J. H. Kastner (Rochester Institute of Technology))
         </h4>
       </div>
 
